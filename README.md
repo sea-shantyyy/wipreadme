@@ -8,7 +8,7 @@
 
 <p align="center">
 <p align="center">
-   <img width="550" height="430" src="https://files.catbox.moe/4xe84n.png" />
+   <img width="550" height="450" src="https://files.catbox.moe/4xe84n.png" />
 </p>
 
 <p align="center">
